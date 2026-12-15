@@ -27,3 +27,5 @@ obj.mech(r)
 <img width="1917" height="1012" alt="M4-1" src="https://github.com/user-attachments/assets/7cf4621a-a1ae-4988-b106-8a932ec854be" />
 
 ## Result
+successfully solved
+
