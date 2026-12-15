@@ -25,3 +25,5 @@ merge()
 <img width="1917" height="1021" alt="M4-2" src="https://github.com/user-attachments/assets/50a353cc-8c6b-4c2b-8cab-cedb56888488" />
 
 ## Result
+successfully solved
+
